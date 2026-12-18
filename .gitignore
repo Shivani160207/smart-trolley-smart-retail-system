@@ -1,0 +1,12 @@
+.idea/
+target/
+out/
+*.class
+*.jar
+*.db
+*.sqlite
+*.sqlite3
+E-Bills/
+RecommendationHistory.csv
+*.log
+.env
